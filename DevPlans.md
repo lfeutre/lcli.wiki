@@ -1,5 +1,10 @@
-TBD
+# Argument Parsing
 
+Probably use [getopt](https://github.com/oubiwann/getopt)
+
+# Subcommands
+
+TBD
 
 # Sources of Inspiration
 
