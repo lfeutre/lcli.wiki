@@ -8,8 +8,6 @@ TBD
 There's really only one function from the Erlang standard library which is useful for getting script args when running a script with an LFE shebang:
 * ``(init:get_plain_arguments)`` - See http://erlang.org/doc/man/init.html#get_plain_arguments-0
 
-Really, the most useful for our purposes is ``get_plain_arguments`` -- iow, that what needs to be further parsed.
-
 ## Erlang Community Efforts
 
 * [getopt](https://github.com/jcomellas/getopt)
