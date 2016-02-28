@@ -1,6 +1,6 @@
 # Argument Parsing
 
-Probably use [getopt](https://github.com/oubiwann/getopt)
+Probably use [getopt](https://github.com/oubiwann/getopt-erl)
 
 # Subcommands
 
