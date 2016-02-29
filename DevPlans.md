@@ -4,7 +4,15 @@ Probably use [getopt](https://github.com/oubiwann/getopt-erl)
 
 # Subcommands
 
-TBD
+Possibly something like this:
+
+* top-level (where the "command" is the script)
+  - has its own spec
+  - parse any args/opts
+* parse command
+  - has *its* own spec
+  - parse the relevant args/opts
+* perform this iteratively until there are no much subcommands.
 
 # Sources of Inspiration
 
